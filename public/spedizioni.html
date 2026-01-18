@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spedizioni – LunaLilly</title>
+
+  <!-- Icone -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS sito -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid align-items-center">
+
+    <button class="navbar-toggler me-2" type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <a href="index.html" class="mx-auto navbar-center text-decoration-none">
+      <span class="navbar-brand">LunaLilly</span>
+    </a>
+
+    <div class="ms-auto d-flex align-items-center">
+      <a href="cart.html" class="cart-icon">
+        <i class="bi bi-bag-heart-fill"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menù</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="collection.html">Collezione</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Carrello</a></li>
+          <li class="nav-item"><a class="nav-link" href="spedizioni.html">Spedizioni</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contatti">Contatti</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-bar">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Spedizioni</li>
+    </ol>
+  </nav>
+</div>
+
+<!-- CONTENUTO -->
+<main class="legal-page">
+
+  <h1>Spedizioni</h1>
+
+  <h2>Costi di spedizione</h2>
+  <p>
+    Le spese di spedizione vengono calcolate al checkout, salvo diverse indicazioni,
+    come promozioni con spedizione gratuita.
+  </p>
+
+  <h2>Tracciamento dell’ordine</h2>
+  <p>
+    Una volta spedito l’ordine, riceverai un’email con il numero di tracciamento.
+    Ti invitiamo a considerare 2–4 giorni lavorativi affinché le informazioni di tracking
+    vengano aggiornate nel sistema del corriere.
+  </p>
+
+  <h2>Indirizzo di spedizione errato o incompleto</h2>
+  <p>
+    È responsabilità del cliente fornire un indirizzo di spedizione corretto e completo.
+    In caso di indirizzo errato o incompleto, non possiamo garantire la consegna
+    e potrebbero essere applicati costi aggiuntivi.
+  </p>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="text-center mt-5 p-4">
+  <p>© 2026 LunaLilly – Tutti i diritti riservati. Pagina a scopo illustrativo</p>
+  <p>
+    <a href="cookie.html">Cookie</a> |
+    <a href="trattamento-dati.html">Trattamento Dati</a> |
+    <a href="privacy.html">Privacy</a>
+  </p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/cart.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LunaLilly Creative</title>
+
+  <!-- Icone -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Stile personalizzato -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid align-items-center">
+
+    <!-- TOGGLER -->
+    <button class="navbar-toggler me-2" type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar"
+      aria-controls="offcanvasNavbar"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- BRAND -->
+    <a href="index.html" class="mx-auto navbar-center text-decoration-none">
+  <span class="navbar-brand">LunaLilly</span>
+</a>
+
+
+    <!-- CART -->
+    <div class="ms-auto d-flex align-items-center">
+     <a href="cart.html" class="cart-icon">
+  <i class="bi bi-bag-heart-fill"></i>
+  <span class="cart-count">0</span>
+</a>
+    </div>
+
+    <!-- OFFCANVAS MENU -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menù</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="collection.html">Collezione</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">Carrello</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="spedizioni.html">Info spedizioni</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contatti">Contatti</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section id="hero" class="hero-section">
+  <div class="hero-content">
+    <h1>Adesivi in resina fatti a mano</h1>
+    <p>Stickers unici, brillanti e resistenti — personalizzazioni artigianali per ogni idea.</p>
+    <a href="collection.html" class="btn btn-primary">Scopri la collezione</a>
+  </div>
+</section>
+
+<!-- STICKERS -->
+<section id="stickers" class="container my-5">
+  <h2 class="text-center">Collezione Adesivi</h2>
+  <div class="carousel" id="carousel-stickers">
+    <div class="carousel-track">
+      <div class="carousel-item">
+  <img src="pics/stickers/petalia.jpeg" alt="Petalia">
+</div>
+     <div class="carousel-item">
+  <img src="pics/stickers/noirée.jpeg" alt="noirée">
+</div>
+     <div class="carousel-item">
+  <img src="pics/stickers/calista.jpeg" alt="Calista">
+</div>
+     <div class="carousel-item">
+  <img src="pics/stickers/lucky.jpeg" alt="Lucky">
+</div>
+    </div>
+    <button class="prev" aria-label="Prev sticker">&#10094;</button>
+    <button class="next" aria-label="Next sticker">&#10095;</button>
+  </div>
+</section>
+
+
+<!-- CONTATTI -->
+<section id="contatti" class="container text-center my-5">
+  <h2>📞 Contatti</h2>
+  <p>Email: <a href="mailto:lunalillycreative@gmail.com">lunalillycreative@gmail.com</a></p>
+  <p>Instagram: <a href="https://instagram.com/_lunalilly_creative_" target="_blank">@_lunalilly_creative_</a></p>
+  <p>Vinted: <a href="https://www.vinted.it/member/277184552-lunalilly3" target="_blank">@lunalilly_3</a></p>
+  
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center mt-5 p-4">
+  <p>© 2026 LunaLilly – Tutti i diritti riservati. Pagina a scopo illustrativo</p>
+  <p><a href="cookie.html">Cookie</a> | <a href="trattamento-dati.html">Trattamento Dati</a> | <a href="privacy.html">Privacy</a></p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/carousel.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/cart.js" defer></script>
+
+</body>
+</html>
